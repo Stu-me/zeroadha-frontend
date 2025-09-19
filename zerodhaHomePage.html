@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zerodha homepage</title>
+    <link rel="icon" href="icon.png">
+</head>
+<body>
+    <div style="padding: 20px;display: flex; justify-content: space-between;">
+    <img src="logo.svg" style="width: 10%;height: 20px;">
+        <div style="display: flex;">
+            <div style="padding:10px;">Sign up</div>
+            <div style="padding:10px;">About</div>
+            <div style="padding:10px;">Product</div>
+            <div style="padding:10px;">Pricing</div>
+        </div>
+    </div>
+    <center>
+    <img src="landing.png" alt="landing image" style="width: 60%;">
+    </center>
+    <center>
+    <p style="font-size: xx-large;">Invest in everything</p>
+    <p style="font-size: xx-large;">Online platform to invest in stocks, derivatives, mutual funds, ETFs, bonds, and more.</p>
+    </center>
+    <center>
+    <input type="submit" id="submit" value="Sign up now" style="width: 15%;height: 30px;background-color: rgb(133, 133, 208); border-radius: 6px;">
+    </center>
+    <div>
+        <table style="width: 85%;">
+            <tr style="width: 70%;">
+                <td>
+                     <p style="font-size: xx-large;">Trust with confidence</p>
+                </td>
+                <td rowspan="5">
+                    <img src="ecosystem.png" style="width: 140%;" alt="eco">
+                </td>
+            </tr>
+            <tr>
+                <td> 
+                    <p style="font-size: x-large;"> Customer-first always</p>
+                    <p style="font-size: large;">That's why 1.6+ crore customers trust Zerodha with ~ ₹6 lakh crores of equity investments, 
+                       making us India’s largest broker; contributing to 15% of daily retail exchange volumes in India.
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                   <p style="font-size: x-large;"> No spam or gimmicks </p>
+                   <p style="font-size: larger;"> No gimmicks, spam, "gamification", or annoying push notifications.
+                    High quality apps that you use at your pace, the way you like. Our philosophies.
+                    </p>
+                </td>
+            </tr>
+             <tr>
+                <td>
+                  <p style="font-size: x-large;"> The Zerodha universe </p>
+                   <p style="font-size: large;"> Not just an app, but a whole ecosystem. 
+                    Our investments in 30+ fintech startups offer you tailored services specific to your needs.
+                    </p>
+                </td>
+            </tr>
+             <tr>
+                <td>
+                    <p style="font-size: x-large;"> Do better with money </p>
+                    <p style="font-size: large;"> With initiatives like Nudge and Kill Switch, 
+                     we don't just facilitate transactions, but actively help you do better with your money.
+                    </p>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+<script>
+var btn=document.querySelector("input");
+var bodyevnt=document.querySelector("body");
+
+
+btn.addEventListener("click",()=>{
+    alert("btn clcked");
+    bodyevnt.style.backgroundColor="red";
+})
+
+</script>
+</html>
